@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Salon Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>✂ Smart Salon</h2>
+    <p>Ballymena, Northern Ireland</p>
+    <nav>
+      <a href="#" onclick="showPage('Dashboard')">Dashboard</a>
+      <a href="#" onclick="showPage('Customers')">Customers</a>
+      <a href="#" onclick="showPage('Employees')">Employees</a>
+      <a href="#" onclick="showPage('Services')">Services</a>
+      <a href="#" onclick="showPage('Appointments')">Appointments</a>
+      <a href="#" onclick="showPage('Bookings')">Bookings</a>
+      <a href="#" onclick="showPage('Payments')">Payments</a>
+      <a href="#" onclick="showPage('Expenses')">Expenses</a>
+      <a href="#" onclick="showPage('Salaries')">Salaries</a>
+      <a href="#" onclick="showPage('Accounting')">Accounting</a>
+      <a href="#" onclick="showPage('Finance')">Finance</a>
+      <a href="#" onclick="showPage('Inventory')">Inventory</a>
+      <a href="#" onclick="showPage('Feedback')">Customer Feedback</a>
+      <a href="#" onclick="showPage('Reports')">Reports</a>
+      <a href="#" onclick="showPage('Settings')">Settings</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header>
+      <h1 id="pageTitle">Dashboard</h1>
+      <span>Smart Salon Management System</span>
+    </header>
+
+    <section id="content">
+      <div class="cards">
+        <div class="card">
+          <h3>Customers</h3>
+          <p id="customerCount">0</p>
+        </div>
+        <div class="card">
+          <h3>Appointments</h3>
+          <p id="appointmentCount">0</p>
+        </div>
+        <div class="card">
+          <h3>Services</h3>
+          <p id="serviceCount">0</p>
+        </div>
+        <div class="card">
+          <h3>Total Income</h3>
+          <p id="incomeTotal">£0.00</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

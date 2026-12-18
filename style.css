@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  background: #f8f2f6;
+  color: #30232e;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #351b32;
+  color: white;
+  padding: 25px 15px;
+}
+
+.sidebar h2 {
+  color: #ff9bc9;
+  margin-bottom: 10px;
+}
+
+.sidebar p {
+  font-size: 12px;
+  margin-bottom: 25px;
+  color: #d8b9d0;
+}
+
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 7px;
+  margin: 4px 0;
+}
+
+.sidebar nav a:hover {
+  background: #a83c79;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  color: #57264c;
+}
+
+header span {
+  color: #86677e;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000c;
+  border-left: 5px solid #d65b9d;
+}
+
+.card h3 {
+  color: #78506e;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #a83c79;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 3px 12px #0000000c;
+}
+
+input, select, button {
+  padding: 12px;
+  margin: 7px 5px 7px 0;
+  border: 1px solid #ddcbd8;
+  border-radius: 7px;
+}
+
+button {
+  background: #a83c79;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background: #702653;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+th {
+  background: #f8e8f1;
+}
+
+@media(max-width: 750px) {
+  body {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .main {
+    padding: 15px;
+  }
+}
